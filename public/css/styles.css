@@ -1,0 +1,87 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background: linear-gradient(135deg,#e8dfd7,#f6f2ed);
+}
+
+/* contenedor */
+.contenedor{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* tarjeta login */
+.login-card{
+    width:320px;
+    padding:40px;
+
+    border-radius:20px;
+
+    background: rgba(255,255,255,0.25);
+    backdrop-filter: blur(20px);
+
+    box-shadow:
+        0 10px 40px rgba(0,0,0,0.2);
+
+}
+
+/* titulo */
+.login-card h2{
+    text-align:center;
+    margin-bottom:30px;
+    font-weight:500;
+}
+
+/* inputs */
+.input-group{
+    margin-bottom:20px;
+}
+
+.input-group input{
+
+    width:100%;
+    padding:12px;
+
+    border:none;
+    border-radius:25px;
+
+    background: rgba(255,255,255,0.6);
+
+    outline:none;
+
+}
+
+/* boton */
+button{
+
+    width:100%;
+    padding:12px;
+
+    border:none;
+    border-radius:25px;
+
+    background:#111;
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+button:hover{
+    background:#333;
+}
